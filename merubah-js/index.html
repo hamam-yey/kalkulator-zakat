@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merubah</title>
+</head>
+<style>
+.contoh{
+    color: tomato;
+    font-size: 20px;
+    margin-bottom: 80px;
+}
+.contoh.kecil{
+    font-size: 10px;
+
+}
+.contoh.besar{
+    font-size: 40px;
+}
+
+</style>
+<body>
+ 
+    <div class="contoh">Isi dari contoh</div>
+    <button id="tombol-kecil">rubah</button>
+    <button id="tombol-besar">rubah</button>
+    <button id="tombol-reset">rubah</button>
+    <button id="tombol-toggle">rubah</button>
+
+
+    <script>
+        const tombolKecil = document.getElementById("tombol-kecil")
+        const tombolBesar = document.getElementById("tombol-besar")
+        const tombolReset = document.getElementById("tombol-reset")
+        const tombolToggle = document.getElementById("tombol-toggle")
+
+        let contoh = document.getElementsByClassName("contoh")
+
+        tombolKecil.addEventListener("click", function(){
+            contoh[0].classList.add("kecil")
+            contoh[0].classList.remove("besar")
+        })
+
+        tombolBesar.addEventListener("click", function(){
+            contoh[0].classList.add("besar")
+            contoh[0].classList.remove("kecil")
+        })
+
+        tombolReset.addEventListener("click", function(){
+            contoh[0].classList.remove("besar")
+            contoh[0].classList.remove("kecil")
+        })
+
+          tombolToggle.addEventListener("click", function(){
+            contoh[0].classList.toggle("besar")
+            
+        })
+    </script>
+</body>
+</html>

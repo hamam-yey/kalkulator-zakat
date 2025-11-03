@@ -1,0 +1,85 @@
+body {
+    display: flex;
+    justify-content: center;
+    padding: 40px 40px;
+    margin: auto;
+    background-color: burlywood;
+}
+
+h2 {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.kontainer {
+    width: 500px;
+    height: 800px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.lampu-traffic {
+    background: rgb(33, 29, 29);
+    width: 200px;
+    height: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgb(0,0,0,0.5);
+}
+
+.lampu {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    margin: auto;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    opacity: 0.3;
+    transition: opacity 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.merah {
+    background-color: red;
+    
+}
+
+.kuning {
+    background-color: yellow;
+    
+}
+
+.hijau {
+    background-color: lime;
+    
+}
+.lampu.nyala{
+    opacity: 100%;
+    box-shadow: 0 0 30px currentColor;
+    animation: berkedip 0.5s ease-in-out;
+}
+@keyframes berkedip{
+    0%, 100%{transform: scale(1);}
+    50% {transform: scale(1.1);}
+}
+.kontrol, .kontrol-manual {
+    margin-top: 20px;
+}
+.tombol{
+    font-weight: bold;
+    background-color: yellow;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+.tombol.manual{
+    background-color: beige;
+}
+#status{
+    font-weight: bolder;
+    font-size: 30px;
+    margin-bottom: 50px;
+}

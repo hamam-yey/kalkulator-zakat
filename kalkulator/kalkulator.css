@@ -1,0 +1,81 @@
+ *{
+    margin: 0;
+    padding: 0;
+ }
+ body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10% 0;
+    text-align: center;
+ }
+
+ .kalkulator {
+      width: 270px;
+      padding: 20px;
+      height: 100%;
+      border: 2px solid;
+      border-radius: 10px;
+ }
+
+ .tampilan {
+     width: 95%;
+     margin: 60px 0;
+     border: 2px solid;
+     border-radius: 4px;
+     height: 50px;
+ }
+
+ table {
+     width: 100%;
+     height: 100%;
+     border-collapse: collapse;
+ }
+
+ td {
+   height: 50px;
+    
+ }
+
+ .tombol {
+    width: 90%;
+    height: 90%;
+    border: 1px solid;
+    border-radius: 4px;
+     font-size: 20px;
+ }
+
+ 
+
+
+ .angka {
+    
+ }
+
+ .operator {
+   background-color: gray;
+ }
+
+ .sama-dengan {
+   background-color: red
+ }
+
+ .reset {
+    width: 98%;
+    height: 50%;
+    padding: 20px;
+    background-color: darkgrey;
+    justify-content: center;
+ }
+
+ .nama-kamu {
+   color: blue;
+ }
+
+ 
+
+ input {
+   
